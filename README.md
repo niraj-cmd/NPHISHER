@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**Automated Website Rendering • HTML Snapshot • Screenshot Verification • Localhost Hosting**
+**Automated Website Rendering • HTML Snapshot • Screenshot Verification • Localhost Hosting • Ethical Guardrails**
 
 </p>
 
@@ -11,6 +11,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge\&logo=python)
 ![Playwright](https://img.shields.io/badge/Playwright-Chromium-green?style=for-the-badge)
 ![Localhost](https://img.shields.io/badge/Server-Localhost-orange?style=for-the-badge)
+![Ethical](https://img.shields.io/badge/Ethical%20Testing-Valid%20Authorization-green?style=for-the-badge)
 
 </p>
 
@@ -20,13 +21,23 @@
 
 **NPHISHER** is a Python-based web snapshot utility built with **Playwright**.
 
-It launches a headless Chromium browser, loads an authorized target website, renders the page, triggers lazy-loaded content, saves the resulting HTML, creates a full-page screenshot, and finally hosts the generated snapshot locally.
+It launches a Chromium browser (headless or headed), loads an **authorized** target website, renders the page, triggers lazy-loaded content, saves the resulting HTML, creates a full-page screenshot, downloads resources, and hosts the generated snapshot locally on a built-in HTTP server.
+
+> **Important:** This project should only be used for **authorized website testing, development, UI research, CTF/lab environments, and archiving**. Do not use it to impersonate services or collect credentials. Ethical guardrails are built into the script.
 
 The main implementation is:
 
-👉 [NPHISHER.py](https://github.com/niraj-cmd/site-cloner/blob/main/NPHISHER.py)
+👉 [NPHISHER.py](https://github.com/niraj-cmd/NPHISHER/blob/main/NPHISHER.py)
 
-> **Important:** Despite the filename, this project should only be used for authorized website testing, development, UI research, CTF/lab environments, and archiving. Do not use it to impersonate services or collect credentials.
+---
+
+## 🆕 What's New
+
+* 🛡️ **Ethical Guardrails**: URL validation with commercial site warnings
+* ⚠️ **No credential harvesting** - authorized testing only
+* 📊 **Resource downloading**: CSS, JS, images automatically extracted
+* 🔄 **HTML rewriting**: References updated to local resources
+* 🌐 **Enhanced URL validation**: Detects and warns about commercial domains
 
 ---
 
